@@ -2,7 +2,7 @@
 
 Welcome! This wiki page will help you get started with NightMarket's developer API.
 
-## Soon you'll be able to:
+### Soon you'll be able to:
 - Get NightMarket's plugin instance
 - Register custom currency handlers
 - Access player data such as current shop items and purchased items
